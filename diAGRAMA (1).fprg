@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<flowgorithm fileversion="2.18">
+
+    <attributes>
+        <attribute name="name" value="DibujarCasas"/>
+    </attributes>
+
+    <function name="Main" type="None">
+        <parameters/>
+        <body>
+
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+
+            <output expression="&quot;Ingrese cantidad de casas:&quot;" newline="True"/>
+            <input variable="n"/>
+
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+
+                <!-- CUADRADO -->
+                <forward expression="50"/>
+                <left expression="90"/>
+
+                <forward expression="50"/>
+                <left expression="90"/>
+
+                <forward expression="50"/>
+                <left expression="90"/>
+
+                <forward expression="50"/>
+                <left expression="90"/>
+
+                <!-- TECHO -->
+                <left expression="45"/>
+                <forward expression="35"/>
+
+                <left expression="90"/>
+                <forward expression="35"/>
+
+                <left expression="45"/>
+
+                <!-- MOVER A LA SIGUIENTE CASA -->
+                <pen_up/>
+
+                <forward expression="100"/>
+
+                <pen_down/>
+
+            </for>
+
+        </body>
+    </function>
+
+</flowgorithm>
